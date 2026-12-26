@@ -1,0 +1,126 @@
+THIRD-PARTY NOTICES AND ATTRIBUTIONS — METEO1NE
+
+This file lists third-party user interface designs, icons, and open-source
+software libraries referenced or incorporated across Meteo1ne products and
+documentation. Each item remains the property of its respective copyright
+holder(s) and is governed by its own license terms.
+
+================================================================================
+1. USER INTERFACE DESIGN ATTRIBUTION (CC BY 4.0)
+================================================================================
+
+This product uses a design by Aimal Naseem (AmiGraphics), licensed under the
+Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+Original design:
+https://www.figma.com/community/file/1373370995584839080/customizable-weather-station-monitoring-ui-design-tablets-and-desktops-free-do
+
+Changes have been made to the original design.
+License information:
+https://creativecommons.org/licenses/by/4.0/
+
+================================================================================
+2. ICON ATTRIBUTIONS (FLATICON FREE LICENSE)
+================================================================================
+
+Selected interface and manual icons are used under the Flaticon Free License
+(https://www.flaticon.com):
+
+- Icon made by Magnific from www.flaticon.com
+- Icon made by afif fudin from www.flaticon.com
+- Icon made by Icon Hubs from www.flaticon.com
+- Icon made by NajmunNahar from www.flaticon.com
+- Icon made by bqlqn from www.flaticon.com
+- Icon made by Komar Dews from www.flaticon.com
+- Icon made by srip from www.flaticon.com
+- Icon made by Stockio from www.flaticon.com
+- Icon made by jocularityart from www.flaticon.com
+- Icon made by max.icons from www.flaticon.com
+- Icon made by Fragneel from www.flaticon.com
+- Icon made by Umeicon from www.flaticon.com
+- Icon made by Christ Design from www.flaticon.com
+- Icon made by IconBaandar from www.flaticon.com
+- Icon made by IYAHICON from www.flaticon.com
+- Icon made by creative_designer from www.flaticon.com
+
+================================================================================
+3. THIRD-PARTY OPEN-SOURCE SOFTWARE LIBRARIES
+================================================================================
+
+- ESP32 Arduino Core (arduino-esp32)
+  Copyright (c) Espressif Systems (Shanghai) Co., Ltd. & Arduino LLC
+  Source: https://github.com/espressif/arduino-esp32
+  License (GNU LGPL v2.1): https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+- MiniCore (MCUdude/MiniCore)
+  Copyright (c) Hans (MCUdude), Arduino Team, Hernando Barragan, and Contributors
+  Source: https://github.com/MCUdude/MiniCore
+  License (GNU LGPL v2.1): https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+- AVR Libc (avr-libc)
+  Copyright (c) 1999-2026 AVR-LibC Contributors
+  Source: https://github.com/avrdudes/avr-libc
+  License (BSD-3-Clause): https://opensource.org/license/bsd-3-clause
+
+- Adafruit Sensor & Peripheral Libraries
+  (Adafruit_BMP3XX, Adafruit_MAX1704X, Adafruit_TMP117/TMP119,
+   Adafruit_HDC302x, Adafruit_BusIO, Adafruit_Sensor)
+  Copyright (c) Adafruit Industries (Limor Fried / Ladyada, Bryan Siepert, and Contributors)
+  Source: https://github.com/adafruit
+  Licenses (BSD-3-Clause / MIT):
+  https://opensource.org/license/bsd-3-clause
+  https://opensource.org/license/mit
+
+- SparkFun_RV-8803_Arduino_Library
+  Copyright (c) SparkFun Electronics (Written by Andy England)
+  Source: https://github.com/sparkfun/SparkFun_RV-8803_Arduino_Library
+  License (MIT): https://opensource.org/license/mit
+
+- SX12XX-LoRa (SX126XLT / SX127XLT)
+  Copyright (c) 2021 Stuart Robinson (StuartsProjects)
+  Source: https://github.com/StuartsProjects/SX12XX-LoRa
+  License (MIT): https://opensource.org/license/mit
+
+- INA226_WE
+  Copyright (c) Wolfgang Ewald (wollewald)
+  Source: https://github.com/wollewald/INA226_WE
+  License (MIT): https://opensource.org/license/mit
+
+- Sensirion Arduino SHT Library (arduino-sht)
+  Copyright (c) Sensirion AG & Contributors
+  Source: https://github.com/Sensirion/arduino-sht
+  License (BSD-3-Clause): https://opensource.org/license/bsd-3-clause
+
+- LTR390 Arduino Library
+  Copyright (c) Igor Levkov (levkovigor)
+  Source: https://github.com/levkovigor/LTR390
+  License (MIT): https://opensource.org/license/mit
+
+- ThingSpeak Communication Library (thingspeak-arduino)
+  Copyright (c) 2017-2025 The MathWorks, Inc.
+  Source: https://github.com/mathworks/thingspeak-arduino
+  License (BSD-3-Clause): https://opensource.org/license/bsd-3-clause
+
+- ArduinoJson
+  Copyright (c) 2014-2025 Benoit Blanchon
+  Source: https://github.com/bblanchon/ArduinoJson
+  License (MIT): https://opensource.org/license/mit
+
+- WiFiManager
+  Copyright (c) tzapu, tablatronix, and contributors
+  Source: https://github.com/tzapu/WiFiManager
+  License (MIT): https://opensource.org/license/mit
+
+- FirebaseClient
+  Copyright (c) 2023-2026 K. Suwatchai (Mobizt)
+  Source: https://github.com/mobizt/FirebaseClient
+  License (MIT): https://opensource.org/license/mit
+
+- ESP-Google-Sheet-Client
+  Copyright (c) 2023-2026 K. Suwatchai (Mobizt)
+  Source: https://github.com/mobizt/ESP-Google-Sheet-Client
+  License (MIT): https://opensource.org/license/mit
+
+- arduino-library-at24cxxx
+  Copyright (c) Stefan Strömberg (stefangs)
+  Source: https://github.com/stefangs/arduino-library-at24cxxx
+  License (Apache-2.0): https://www.apache.org/licenses/LICENSE-2.0
