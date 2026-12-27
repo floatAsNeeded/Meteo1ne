@@ -17,9 +17,7 @@ Public manuals, wiring notes, and standalone example sketches for the **Meteo1ne
 
 ## Repository Structure
 - `CONFIGURATIONS.md` — Node bundles, indicative at-cost pricing, and LoRa frequency/DIP references.
-- `docs/indoor-monitor-manual.md` — Guide for the 2.7-inch E-ink indoor monitor (`ESP32`, `SHT40`, `SX1276`).
-- `docs/Meteo1ne-Manual.pdf` — Optional release snapshot of the main manual (if retained).
-- `examples/` — Standalone Arduino helper sketches (such as `calcSunriseSunset()`).
+- `examples/` — Standalone helper sketches.
 - `THIRD-PARTY-NOTICES.txt` — UI attribution, Flaticon icon credits, and third-party library notices.
 
 ## Contact & Orders
