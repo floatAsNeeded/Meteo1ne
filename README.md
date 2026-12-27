@@ -2,14 +2,18 @@ Meteo1ne Documentation & Public Examples
 
 Public manuals, wiring notes, and standalone example sketches for the Meteo1ne solar LoRa weather and environment station.
 
-- **Configurations & Indicative Pricing:** [CONFIGURATIONS.md](./CONFIGURATIONS.md)
+## Hardware Architecture
+- **Sensor nodes:** `ATmega328PB` + 32 kHz crystal in power-save mode (low-power anemometer and rain gauge sampling), I²C multiplexer with startup auto-detection, LoRa transceiver.
+- **Display console:** ESP32 driving a 7.0-inch DWIN touchscreen (dynamic weather backgrounds, built-in BMP390, microSD logging, 5V USB-C with 18650 backup, or headless gateway mode).
+
+## Links & Docs
+- **Configurations & At-Cost Pricing:** [CONFIGURATIONS.md](./CONFIGURATIONS.md)
+- **User Manual:** [docs/MANUAL.md](./docs/MANUAL.md)
 - **Live Dashboard:** [Meteo1ne Dashboard](https://meteostazione-77b29.web.app/dashboard.html?deviceId=24DCC34CAA58)
 - **Live Weather Networks:** [LineaMeteo](https://www.lineameteo.it/stazioni.php?id=1484) · [Weather Underground](https://www.wunderground.com/dashboard/pws/IGUALD16) · [Weathercloud](https://app.weathercloud.net/d5602915664#profile) · [PWSweather](https://www.pwsweather.com/station/pws/FLAMINIASTAZIONE) · [WOW](https://wow.meteo.be/en/?id=019bc613-1036-73e5-9435-16d57fca45a2&lang=en&zoomLevel=13&lat=43.239649&long=12.774698)
-- **Orders & Support:** `lineameteostazione@gmail.com`
-  
-## Hardware Architecture
-- **Sensor nodes:** `ATmega328PB` + 32 kHz crystal in power-save mode, I²C multiplexer with startup auto-detection, LoRa radio.
-- **Display console:** ESP32 driving a 7.0-inch DWIN touchscreen (dynamic weather backgrounds, BMP390, microSD, 5V USB-C with 18650 backup, or headless gateway mode).
+
+## Contact & Orders
+Email `lineameteostazione@gmail.com` with your region/frequency band (`EU 868`, `AU/US 915`, etc.) and desired nodes.
 
 Repository structure
 
