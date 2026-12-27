@@ -12,7 +12,7 @@ Public manuals, wiring notes, and standalone example sketches for the **Meteo1ne
 
 ## Configurations, Pricing & Manuals
 - **Configurations & at-cost pricing:** [CONFIGURATIONS.md](./CONFIGURATIONS.md)
-- **Main user manual (live Google Doc):** `[Paste Google Docs "Publish to the web" URL]` *(replaces static `docs/manual.md` edits; optionally keep `docs/Meteo1ne-Manual.pdf` for frozen release snapshots)*
+- **Main user manual (live published Google Doc, read-only):** [Meteo1ne Manual](https://docs.google.com/document/d/e/2PACX-1vTLDYBmJD55xmRAHuDE9bUFifxcTM8mpz2TZWeevLam3knLzw3nBcg_acQh1zHMfaiDZ0ctZ2GWH7F2/pub)
 - **Indoor monitor manual:** [docs/indoor-monitor-manual.md](./docs/indoor-monitor-manual.md)
 
 ## Repository Structure
