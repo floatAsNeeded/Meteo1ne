@@ -4,7 +4,7 @@ Approximate small-batch estimates only (excludes shipping).
 
 | Bundle / Node | Key Details | Indicative Price |
 | :--- | :--- | :--- |
-| **Core Kit** | Outdoor sensor unit (temp/humidity) + 7.0-inch LCD console (USB-C, BMP390, microSD included) | ~€150 |
+| **Core Kit** | Outdoor sensor unit (with temp/humidity sensor) + 7.0-inch LCD console (USB-C, BMP390, microSD included) | ~€150 |
 | **Headless Gateway** | Outdoor sensor unit + screenless LoRa-to-Wi-Fi receiver | ~€85 |
 | **Indoor Node** | Comfort-face indoor temperature & humidity monitor | ~€35 |
 | **Soil Node** | Dual-channel analog and RS485 soil moisture/temp probe | ~€45 |
