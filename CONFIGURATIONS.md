@@ -1,6 +1,6 @@
 # Meteo1ne Configurations & Indicative Pricing
 
-Approximate small-batch estimates only (excludes shipping, taxes, VAT/import fees, and optional 18650/AAA cells).
+Approximate small-batch estimates only (excludes shipping).
 
 | Bundle / Node | Key Details | Indicative Price |
 | :--- | :--- | :--- |
