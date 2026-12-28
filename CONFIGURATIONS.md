@@ -4,20 +4,25 @@ Approximate small-batch estimates only (excludes shipping).
 
 | Bundle / Node | Key Details | Indicative Price |
 | :--- | :--- | :--- |
-| **Core Kit** | Outdoor sensor unit (with temp/humidity sensor) + 7.0-inch LCD console (USB-C, BMP390, microSD included) | ~€150 |
-| **Headless Gateway** | Outdoor sensor unit + screenless LoRa-to-Wi-Fi receiver | ~€85 |
-| **Indoor Node** | Comfort-face indoor temperature & humidity monitor | ~€35 |
-| **Soil Node** | Dual-channel analog and RS485 soil moisture/temp probe | ~€45 |
-| **Soil Extra (Single + Lux)** | Single analog soil probe + ambient lux sensor | ~€40 |
+| Core Kit | Outdoor unit + 7.0-inch LCD console (5V USB-C, BMP390, microSD) | ~€150 |
+| Headless Gateway | Outdoor unit + screenless receiver | ~€95 |
+| Indoor Node | Comfort-face monitor | ~€30 |
+| Soil Node | Analog and RS485 probe | ~€45 |
+| Soil Extra (Single + Lux) | Single analog soil probe + lux sensor | ~€40 |
 
-## Optional Sensors & Accessories
+## Outdoor Sensors & Accessories (Optional Add-ons)
 
-| Add-on | Description | Indicative Price |
-| :--- | :--- | :--- |
-| **Solar Radiation Shield** | Multi-plate passive radiation shield for accurate outdoor temp/humidity | ~€15 |
-| **Misol Anemometer** | Wind speed and wind direction sensor (RJ11 plug-and-play) | ~€22 |
-| **Misol Rain Gauge** | Self-emptying tipping bucket rain collector (RJ11 plug-and-play) | ~€22 |
-| **Solar Radiation & UV Sensor** | Outdoor irradiance (W/m²) and UV index sensor module | ~€20 |
+| Sensor / Accessory | Tier / IC | Key Details | Indicative Price |
+| :--- | :--- | :--- | :--- |
+| **Temp & Humidity (Basic)** | Basic (`SHT40`) | RJ11 probe (±0.2 °C, ±1.8% RH) | ~€10 |
+| **Temp & Humidity (Medium)** | Medium (`SHT41`) | RJ11 probe (±0.2 °C, ±1.8% RH, tighter spec) | ~€15 |
+| **Temp & Humidity (Pro)** | Pro (`SHT45` / `HDC3022`) | High-accuracy RJ11 probe (±0.1 °C, ±0.5–1.0% RH) | ~€25 |
+| **Precision Temp Probe** | Pro (`TMP117`) | High-accuracy digital temperature probe (±0.1 °C) | ~€15 |
+| **Ultra-Precision Temp Probe** | Pro+ (`TMP119`) | Laboratory-grade temperature probe (±0.08 °C) | ~€20 |
+| **Solar Radiation Shield** | Accessory | Multi-plate passive radiation shield | ~€15 |
+| **Misol Anemometer** | Accessory | Wind speed & direction sensor (RJ11) | ~€25 |
+| **Misol Rain Gauge** | Accessory | Tipping bucket rain collector (RJ11) | ~€25 |
+| **Solar Radiation & UV** | Accessory | Irradiance (W/m²) & UV index sensor | ~€20 |
 
 ## LoRa DIP Switch Reference (EU 869.525 MHz & AU 915.255 MHz)
 
@@ -31,3 +36,4 @@ Approximate small-batch estimates only (excludes shipping).
 *Note: US operation (915.255 MHz, BW500): SF12 drops to 804.9 ms on-air time (0.134% duty cycle). Temperature & humidity are sampled every 20 s regardless of transmission interval.*
 
 For availability or custom builds, email `lineameteostazione@gmail.com` with your region and node list.
+
