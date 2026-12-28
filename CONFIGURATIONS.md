@@ -7,8 +7,8 @@ Approximate small-batch estimates only (excludes shipping).
 | Core Kit | Outdoor unit + 7.0-inch LCD console (USB-C, BMP390, microSD) | ~€150 |
 | Headless Gateway | Outdoor unit + screenless receiver (USB-C, BMP390, microSD) | ~€95 |
 | Indoor Node | Comfort-face monitor | ~€30 |
-| Soil Node | Analog and RS485 probe | ~€45 |
-| Soil Extra (Single + Lux) | Single analog soil probe + lux sensor | ~€40 |
+| Soil Node (Full) | Base soil node + 1× Analog probe + 1× Full RS485 probe (Temp/Hum/EC/pH) | ~€60 |
+| Soil Extra (Single + Lux) | Base soil node + 1× Analog soil probe + ambient lux sensor | ~€40 |
 
 ## Outdoor Sensors & Accessories (Optional Add-ons)
 
