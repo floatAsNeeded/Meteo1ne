@@ -4,11 +4,20 @@ Approximate small-batch estimates only (excludes shipping).
 
 | Bundle / Node | Key Details | Indicative Price |
 | :--- | :--- | :--- |
-| Core Kit | Outdoor unit + 7.0-inch LCD console (5V USB-C, 18650 backup, BMP390, microSD) | ~€[XXX]–€[XXX] |
-| Headless Gateway | Outdoor unit + screenless receiver | ~€[XXX]–€[XXX] |
-| Indoor Node | Comfort-face monitor  | ~€[XX]–€[XX] |
-| Soil Node | Analog and RS485 probe | ~€[XX]–€[XX] |
-| Soil Extra (Single + Lux) | Single analog soil probe + lux sensor | ~€[XX]–€[XX] |
+| **Core Kit** | Outdoor sensor unit (temp/humidity) + 7.0-inch LCD console (USB-C, BMP390, microSD included) | ~€150 |
+| **Headless Gateway** | Outdoor sensor unit + screenless LoRa-to-Wi-Fi receiver | ~€85 |
+| **Indoor Node** | Comfort-face indoor temperature & humidity monitor | ~€35 |
+| **Soil Node** | Dual-channel analog and RS485 soil moisture/temp probe | ~€45 |
+| **Soil Extra (Single + Lux)** | Single analog soil probe + ambient lux sensor | ~€40 |
+
+## Optional Sensors & Accessories
+
+| Add-on | Description | Indicative Price |
+| :--- | :--- | :--- |
+| **Solar Radiation Shield** | Multi-plate passive radiation shield for accurate outdoor temp/humidity | ~€15 |
+| **Misol Anemometer** | Wind speed and wind direction sensor (RJ11 plug-and-play) | ~€22 |
+| **Misol Rain Gauge** | Self-emptying tipping bucket rain collector (RJ11 plug-and-play) | ~€22 |
+| **Solar Radiation & UV Sensor** | Outdoor irradiance (W/m²) and UV index sensor module | ~€20 |
 
 ## LoRa DIP Switch Reference (EU 869.525 MHz & AU 915.255 MHz)
 
