@@ -4,8 +4,8 @@ Approximate small-batch estimates only (excludes shipping).
 
 | Bundle / Node | Key Details | Indicative Price |
 | :--- | :--- | :--- |
-| Core Kit | Outdoor unit + 7.0-inch LCD console (5V USB-C, BMP390, microSD) | ~€150 |
-| Headless Gateway | Outdoor unit + screenless receiver | ~€95 |
+| Core Kit | Outdoor unit + 7.0-inch LCD console (USB-C, BMP390, microSD) | ~€150 |
+| Headless Gateway | Outdoor unit + screenless receiver (USB-C, BMP390, microSD) | ~€95 |
 | Indoor Node | Comfort-face monitor | ~€30 |
 | Soil Node | Analog and RS485 probe | ~€45 |
 | Soil Extra (Single + Lux) | Single analog soil probe + lux sensor | ~€40 |
@@ -14,6 +14,7 @@ Approximate small-batch estimates only (excludes shipping).
 
 | Sensor / Accessory | Tier / IC | Key Details | Indicative Price |
 | :--- | :--- | :--- | :--- |
+| **Solar Radiation & UV** | Accessory | Irradiance (W/m²) & UV index sensor | ~€20 |
 | **Temp & Humidity (Basic)** | Basic (`SHT40`) | RJ11 probe (±0.2 °C, ±1.8% RH) | ~€10 |
 | **Temp & Humidity (Medium)** | Medium (`SHT41`) | RJ11 probe (±0.2 °C, ±1.8% RH, tighter spec) | ~€15 |
 | **Temp & Humidity (Pro)** | Pro (`SHT45` / `HDC3022`) | High-accuracy RJ11 probe (±0.1 °C, ±0.5–1.0% RH) | ~€25 |
@@ -22,7 +23,9 @@ Approximate small-batch estimates only (excludes shipping).
 | **Solar Radiation Shield** | Accessory | Multi-plate passive radiation shield | ~€15 |
 | **Misol Anemometer** | Accessory | Wind speed & direction sensor (RJ11) | ~€25 |
 | **Misol Rain Gauge** | Accessory | Tipping bucket rain collector (RJ11) | ~€25 |
-| **Solar Radiation & UV** | Accessory | Irradiance (W/m²) & UV index sensor | ~€20 |
+| **Analog Soil Moisture** | Soil (Analog) | Capacitive / analog soil moisture probe | €15 |
+| **RS485 Soil Probe (T/H)** | Soil (RS485) | Industrial RS485 soil temperature & moisture probe | €15 |
+| **RS485 Soil Probe (Full)** | Soil (RS485 Pro) | Industrial RS485 soil moisture, temp, EC & pH probe | €30 |
 
 ## LoRa DIP Switch Reference (EU 869.525 MHz & AU 915.255 MHz)
 
