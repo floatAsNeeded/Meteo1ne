@@ -1,6 +1,6 @@
 # Meteo1ne Configurations & Indicative Pricing
 
-Approximate small-batch estimates only (excludes shipping).
+Approximate small-batch estimates only (excludes shipping). Batteries are not included or shipped (antennas are included where applicable), and all units are pre-assembled and tested before dispatch.
 
 | Bundle / Node | Key Details | Indicative Price |
 | :--- | :--- | :--- |
