@@ -13,7 +13,7 @@ Public manuals, wiring notes, and standalone example sketches for the **Meteo1ne
 ## Configurations, Pricing & Manuals
 - **Configurations & at-cost pricing:** [CONFIGURATIONS.md](./CONFIGURATIONS.md)
 - **Main user manual:** [Meteo1ne Manual](https://docs.google.com/document/d/e/2PACX-1vTLDYBmJD55xmRAHuDE9bUFifxcTM8mpz2TZWeevLam3knLzw3nBcg_acQh1zHMfaiDZ0ctZ2GWH7F2/pub)
-- **Indoor monitor manual:** [docs/indoor-monitor-manual.md](./docs/indoor-monitor-manual.md)
+- **Indoor monitor manual:** COMING SOON!
 
 ## Repository Structure
 - `CONFIGURATIONS.md` — Node bundles, indicative at-cost pricing, and LoRa frequency/DIP references.
